@@ -11,7 +11,7 @@ app.use(express.json());
 // cors setup
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: "https://tic-tack-toe-game-frontend.onrender.com",
     methods: "GET,POST,PUT,DELETE",
     credentials: true,
   })
